@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+    background-color: rgb(245, 212, 230);
+}
+
+button {
+    margin: 10px;
+    padding: 10px;
+
+}
+
+#name {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#countdown {
+    font-size: 20px;
+    margin-top: 10px;
+    letter-spacing: 10px;
+}
